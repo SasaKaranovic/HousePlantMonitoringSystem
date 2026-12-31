@@ -32,3 +32,30 @@ Blog page: https://sasakaranovic.com/projects/diy-house-plants-watering-system-p
 
 Build watering system for house plants. In part two of this video series, we will create a central unit that takes sensor readings and also waters our plants on command.
 
+<br/>
+
+## Join the community
+
+[![Sasa Karanovic Forum](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_forum.png) Join us on Forum](https://sklnk.com/forum)
+
+[![Sasa Karanovic Discord Server](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_discord.png) Join us on Discord](https://sklnk.com/discord)
+
+<br/>
+
+## Where you can find more
+
+[![Sasa Karanovic Website](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_homepage.png) Home Page](https://sasakaranovic.com)
+
+[![Web Shop](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_shop.png) Web Shop](https://shop.sasakaranovic.com)
+
+[![Project Documentation](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_docs.png) Documentation](https://docs.sasakaranovic.com)
+
+[![Sasa Karanovic on YouTube](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_youtube.png) YouTube](https://youtube.com/@SasaKaranovic)
+
+[![Sasa Karanovic on GitHub](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_github.png) GitHub](https://sklnk.com/github)
+
+[![Sasa Karanovic on Instagram](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_instagram.png) Instagram](https://sklnk.com/instagram)
+
+[![Sasa Karanovic on X](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_twitter.png) X](https://sklnk.com/twitter)
+
+[![Support through GitHub Sponsorship](https://raw.githubusercontent.com/SasaKaranovic/common/master/assets/footer_github.png) Support @ GitHub](https://sklnk.com/sponsor-github)
